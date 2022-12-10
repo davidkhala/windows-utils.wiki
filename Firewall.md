@@ -1,0 +1,2 @@
+[Edit inbound/outbound rules](https://www.liquidweb.com/kb/open-a-port-in-windows-firewall/#:~:text=Open%20a%20Port%20in%20Windows%20Server%20Firewall%201,Port%20radio%20button%20and%20click%20Next.%20More%20items)
+- Open Windows App `Windows Defender Firewall with Advanced Security`
