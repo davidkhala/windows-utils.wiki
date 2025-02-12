@@ -5,5 +5,7 @@
 - Don't write unnecessary code even if it doesn't hurt anything. It adds unnecessary complexity. Attention to detail goes a long way when writing any PowerShell code.
 - Develop a standard and stick to it.
 
+# Pester: The native PowerShell Testing Framework
+
 # Reference
 - [PowerShell Source](https://github.com/powershell/powershell)
