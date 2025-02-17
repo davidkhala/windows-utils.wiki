@@ -6,6 +6,7 @@
 - Develop a standard and stick to it.
 
 # Pester: The native PowerShell Testing Framework
+> [Windows 10 / Windows Server 2016 and later ships with Pester version 3.4.0](https://pester.dev/docs/introduction/installation/#windows)
 
 # Reference
 - [PowerShell Source](https://github.com/powershell/powershell)
