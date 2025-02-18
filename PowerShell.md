@@ -1,3 +1,5 @@
+# version notes
+- PowerShell 7 is designed to coexist with Windows PowerShell 5.1
 # Philosophy
 - Don't over complicate things. Keep it simple and use the most straight forward way to accomplish a task. 
 - Avoid aliases and positional parameters in any code that you reuse. Format your code for readability. 
