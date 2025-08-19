@@ -1,4 +1,9 @@
 - [aws]()
 - [OCI]()
+# Windows 365
+- Single-session
+- Simplest deployment: for SME and personal usage
+  - no Azure resource management
+
 
 
