@@ -4,6 +4,7 @@
 - Single-session
 - Simplest deployment: for SME and personal usage
   - no Azure resource management
+  - Cannot offer to personal email
 
 
 
