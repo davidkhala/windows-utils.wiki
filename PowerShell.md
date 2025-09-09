@@ -10,5 +10,13 @@
 # Pester: The native PowerShell Testing Framework
 > [Windows 10 / Windows Server 2016 and later ships with Pester version 3.4.0](https://pester.dev/docs/introduction/installation/#windows)
 
+# Integrated Scripting Environment(ISE)
+The GUI IDE of powershell
+
+Deprecated
+- no updates since Powershell 5.1
+- replaced by VSCode with powershell extension
+
+
 # Reference
 - [PowerShell Source](https://github.com/powershell/powershell)
